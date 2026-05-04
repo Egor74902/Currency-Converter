@@ -2,3 +2,13 @@ __pycache__/
 *.pyc
 conversion_history.json
 .env
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
